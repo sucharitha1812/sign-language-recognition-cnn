@@ -190,6 +190,7 @@ sign-language-recognition-cnn/
 │
 ├── README.md
 ├── sign_language_recognition.ipynb
+├── sign_language_recognition.py
 ├── sign_language_recognition_report.pdf
 ├── sign_language_recognition_presentation.pdf
 │
